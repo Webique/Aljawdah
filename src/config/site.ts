@@ -16,8 +16,8 @@ export const siteConfig = {
   },
 
   location: {
-    city: "Jeddah",
-    district: "Al-Mohammadiyah",
+    city: "Taif",
+    district: "Qarwa, Ibn Rushd",
     country: "Saudi Arabia"
   },
 
